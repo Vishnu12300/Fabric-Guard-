@@ -1,0 +1,5 @@
+{
+  "name": "Fabric Guard AI",
+  "description": "AI-powered fabric defect detection system using Gemini API for real-time analysis and quality control.",
+  "requestFramePermissions": ["camera"]
+}

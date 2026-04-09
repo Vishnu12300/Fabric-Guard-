@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "Scan": {
+      "title": "Scan",
+      "description": "A fabric defect detection scan record.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "The UID of the user who performed the scan." },
+        "defectType": { "type": "string", "description": "The type of defect detected (hole, stain, broken yarn, or Not Fabric)." },
+        "confidence": { "type": "number", "description": "The confidence score of the detection." },
+        "timestamp": { "type": "string", "format": "date-time", "description": "When the scan was performed." }
+      },
+      "required": ["userId", "defectType", "confidence", "timestamp"]
+    }
+  },
+  "firestore": {
+    "/scans/{scanId}": {
+      "schema": "Scan",
+      "description": "Collection of fabric defect scans."
+    }
+  }
+}

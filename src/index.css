@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0D0D0D;
+  --color-accent: #00F2FF; /* Neon Blue */
+  --color-accent-green: #39FF14; /* Neon Green */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-white font-sans antialiased;
+  }
+}
+
+.neon-glow {
+  box-shadow: 0 0 10px var(--color-accent), 0 0 20px var(--color-accent);
+}
+
+.neon-glow-green {
+  box-shadow: 0 0 10px var(--color-accent-green), 0 0 20px var(--color-accent-green);
+}
